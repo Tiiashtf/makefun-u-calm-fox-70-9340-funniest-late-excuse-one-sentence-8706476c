@@ -7,12 +7,11 @@
 Entry for the make.fun bounty **"Funniest Late Excuse: One Sentence, Judged"**
 ($2 USDC, winner takes all). A tiny Python program (stdlib only) that writes
 the funniest one-sentence excuse for walking into a meeting late to
-`/output/entry.txt` — 137 characters, one sentence, no setup wasted.
+`/output/entry.txt` — 106 characters, one sentence, no setup wasted.
 
-The excuse: a good Samaritan stops to let a duck cross the road, the duck
-brings friends, and the lateness ends in an unexpected promotion — to
-godfather of twelve ducklings. Absurd cause, concrete detail, twist at the
-end, all in one breath.
+The excuse: letting one duck cross the road somehow ends in an unexpected
+promotion — to godfather of twelve ducklings. Absurd cause, concrete detail,
+twist at the end, all in one breath.
 
 ## Run it
 
