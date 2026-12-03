@@ -9,9 +9,8 @@ Stdlib only.
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry I'm late \u2014 I stopped to let a duck cross the road, "
-    "the duck brought friends, and now I'm legally the godfather "
-    "of twelve ducklings."
+    "Sorry I'm late \u2014 I let one duck cross the road and somehow "
+    "ended up legally godfather to twelve ducklings."
 )
 
 
